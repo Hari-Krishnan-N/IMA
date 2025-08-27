@@ -1,0 +1,31 @@
+# Human Pose Analyzer - Requirements
+# Enhanced OpenPose implementation with infant movement analysis capabilities
+
+# Core Deep Learning Dependencies
+tensorflow>=2.4.0,<2.14.0
+keras>=2.4.0,<2.14.0
+numpy>=1.19.0,<1.25.0
+
+# Computer Vision and Image Processing
+opencv-python>=4.5.0,<4.9.0
+scipy>=1.6.0,<1.11.0
+Pillow>=8.0.0,<10.1.0
+
+# Data Handling and Configuration
+pandas>=1.2.0,<2.1.0
+h5py>=3.1.0,<3.10.0
+ConfigObj>=5.0.6
+
+# Visualization and Plotting
+matplotlib>=3.3.0,<3.8.0
+
+# System and Utility Libraries
+# Note: argparse, os, sys, math, time, pickle are built-in Python modules
+
+# Optional Training Dependencies (uncomment if needed for model training)
+# pycocotools>=2.0.2
+# cython>=0.29.0
+
+# Development and Testing (optional)
+# jupyter>=1.0.0
+# notebook>=6.0.0
